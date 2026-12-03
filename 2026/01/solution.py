@@ -15,6 +15,11 @@ def part1(ids: list[int]) -> int:
     return prod(id_ for id_, _ in Counter(ids).most_common(3))
 
 
+def part2(ids: list[int]) -> int:
+    return prod(id_ for id_, _ in Counter(ids).most_common()[-3:])
+
+
 if __name__ == "__main__":
     ids = parse(read_input(__file__))
     print("Part 1:", part1(ids))
+    print("Part 2:", part2(ids))
