@@ -3,7 +3,7 @@ from collections import Counter
 from math import prod
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
 from helper import read_input  # noqa: E402
 
 
