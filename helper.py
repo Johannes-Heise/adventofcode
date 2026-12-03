@@ -1,4 +1,4 @@
-"""Shared utilities for the Advent of Code 2026 solutions."""
+"""Shared utilities for the Advent of Code solutions."""
 
 import sys
 from pathlib import Path
