@@ -4,7 +4,7 @@ from math import prod
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
-from helper import read_input  # noqa: E402
+from helper import run  # noqa: E402
 
 
 def parse(text: str) -> list[int]:
@@ -20,6 +20,4 @@ def part2(ids: list[int]) -> int:
 
 
 if __name__ == "__main__":
-    ids = parse(read_input(__file__))
-    print("Part 1:", part1(ids))
-    print("Part 2:", part2(ids))
+    run(__file__, parse, part1, part2)

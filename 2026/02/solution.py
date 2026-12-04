@@ -3,7 +3,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
-from helper import read_input  # noqa: E402
+from helper import run  # noqa: E402
 
 COLORS = "roygbv"
 
@@ -42,6 +42,4 @@ def part2(program: str) -> int:
 
 
 if __name__ == "__main__":
-    program = parse(read_input(__file__))
-    print("Part 1:", part1(program))
-    print("Part 2:", part2(program))
+    run(__file__, parse, part1, part2)
